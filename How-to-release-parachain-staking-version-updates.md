@@ -21,5 +21,5 @@ git push -u origin <feature-branch>
 
 # PR from feature-branch to oak-staging (on our repo!)
 # Once pr is merged cut release branch
-# Note: Don't squash and merge!
+# NOTE: DON'T SQUASH AND MERGE!
 ```
